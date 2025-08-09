@@ -1,0 +1,77 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Date Invitation</title>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: #f8f1ff;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      color: #7845c4;
+      margin-bottom: 32px;
+    }
+    .buttons {
+      display: flex;
+      gap: 24px;
+      margin-top: 16px;
+    }
+    button {
+      background: #db9fff;
+      color: #3d2469;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      padding: 14px 32px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #c781fd;
+    }
+    .yay {
+      font-size: 2rem;
+      color: #ae35f6;
+      animation: pop 0.7s;
+      margin-top: 32px;
+      font-weight: bold;
+    }
+    @keyframes pop {
+      0% { transform: scale(0.7); opacity: 0.4;}
+      60% { transform: scale(1.1);}
+      100% { transform: scale(1); opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="content">
+    <h1>Will you go on a date with me?</h1>
+    <div class="buttons">
+      <button onclick="showYay()">Yes</button>
+      <button onclick="showYay()">Absolutely yes</button>
+    </div>
+  </div>
+  <script>
+    function showYay() {
+      const content = document.getElementById('content');
+      content.innerHTML = '<span class="yay">yayyyyy</span>';
+    }
+  </script>
+</body>
+</html>
